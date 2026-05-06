@@ -1,2 +1,3 @@
-# Testimonials-Project
-The goal of this project is to do something, I'm not really sure right now.
+
+The goal of this project is to allow current and former students to leave testimonials that prospective students can read. (no cause for concern)
+
